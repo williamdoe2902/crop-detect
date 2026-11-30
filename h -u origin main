@@ -1,0 +1,14 @@
+ .github/copilot-instructions.md |  10 [32m+[m[31m-[m
+ .gitignore                      |   6 [32m+[m[31m-[m
+ README.md                       |  66 [32m+++[m[31m---[m
+ app/main.py                     | 452 [32m++++++++++++++++++++[m[31m--------------------[m
+ app/scanner.py                  | 440 [32m+++++++++++++++++++[m[31m-------------------[m
+ app/static/app.js               | 396 [32m+++++++++++++++++[m[31m------------------[m
+ app/static/styles.css           | 250 [32m+++++++++++[m[31m-----------[m
+ app/templates/index.html        | 198 [32m+++++++++[m[31m---------[m
+ app/templates/report.html       |  74 [32m+++[m[31m----[m
+ pyproject.toml                  |   2 [32m+[m[31m-[m
+ requirements.txt                |   6 [32m+[m[31m-[m
+ tests/test_main.py              | 134 [32m++++++[m[31m------[m
+ tests/test_scanner.py           |  84 [32m++++[m[31m----[m
+ 13 files changed, 1059 insertions(+), 1059 deletions(-)
